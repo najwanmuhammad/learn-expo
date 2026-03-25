@@ -1,13 +1,13 @@
-// import { Link } from "expo-router";
+import { Link } from "expo-router";
 import { StyleSheet, Text, View } from "react-native";
 
 export default function Index() {
   return (
     <View style={styles.container}>
       <Text style={styles.text}>Hello Expo</Text>
-      {/* <Link href={"/about"} style={styles.button}>
+      <Link href={"/about"} style={styles.button}>
         go to about screen
-      </Link> */}
+      </Link>
     </View>
   );
 }
