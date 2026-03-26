@@ -12,21 +12,21 @@ export default function Button({ label, theme, onPress }: Props) {
     return (
       <View
         style={[
-          Styles.buttonContainer,
+          styles.buttonContainer,
           { borderWidth: 4, borderColor: "#ffd33d", borderRadius: 18 },
         ]}
       >
         <Pressable
-          style={[Styles.button, { backgroundColor: "#fff" }]}
+          style={[styles.button, { backgroundColor: "#fff" }]}
           onPress={onPress}
         >
           <FontAwesome
             name="picture-o"
             size={18}
             color="#25292e"
-            style={Styles.buttonIcon}
+            style={styles.buttonIcon}
           />
-          <Text style={[Styles.buttonLabel, { color: "#25292e" }]}>
+          <Text style={[styles.buttonLabel, { color: "#25292e" }]}>
             {label}
           </Text>
         </Pressable>
@@ -34,15 +34,15 @@ export default function Button({ label, theme, onPress }: Props) {
     );
   }
   return (
-    <View style={Styles.buttonContainer}>
-      <Pressable style={Styles.button} onPress={onPress}>
-        <Text style={Styles.buttonLabel}>{label}</Text>
+    <View style={styles.buttonContainer}>
+      <Pressable style={styles.button} onPress={onPress}>
+        <Text style={styles.buttonLabel}>{label}</Text>
       </Pressable>
     </View>
   );
 }
 
-const Styles = StyleSheet.create({
+const styles = StyleSheet.create({
   buttonContainer: {
     width: 320,
     height: 68,
